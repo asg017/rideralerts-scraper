@@ -1,0 +1,28 @@
+[project]
+name = "rideralerts-scraper"
+version = "0.1.0a1"
+description = "Poll vehicle positions from rideralerts.com InfoPoint (Avail AVL) transit agencies into SQLite"
+readme = "README.md"
+authors = [
+    { name = "Alex Garcia" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "click>=8.1",
+    "httpxyz>=0.31.2",
+    "sqlite-tg>=0.0.1a21",
+]
+
+[project.scripts]
+rideralerts-scraper = "rideralerts_scraper.cli:app"
+
+[build-system]
+requires = ["uv_build>=0.9.5,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+    "solite==0.0.1a36",
+    "solite-codegen-python-sqlite3>=0.0.1a4",
+]
