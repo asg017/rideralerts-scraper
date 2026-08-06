@@ -1,6 +1,6 @@
 [project]
 name = "rideralerts-scraper"
-version = "0.1.0a1"
+version = "0.1.0a2"
 description = "Poll vehicle positions from rideralerts.com InfoPoint (Avail AVL) transit agencies into SQLite"
 readme = "README.md"
 authors = [
